@@ -1,3 +1,4 @@
+# The print() function is often used to output variables.
 # Print "Hello World!"
 print("Hello World!")
 
